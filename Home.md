@@ -1,7 +1,7 @@
-Welcome to the Othello-CS161-SHS-P2-2015 wiki!
+# Welcome to the Othello-CS161-SHS-P2-2015 wiki!
 
-This wiki exists really only to host images for our project! Sorry!
+This wiki will track the current state of each branch.
 
-![](https://drive.google.com/file/d/0BxKIQfA5xicAc1NHd0hrZ0JheXM/view?usp=sharing)
-
-![](https://drive.google.com/file/d/0BxKIQfA5xicAM1hWeGUyS3NFUkE/view?usp=sharing)
+## **Current branches:**
+1. Master: The current progress on the main project. Should be (relatively) bug free
+1. Niebur commits: All of Alex Niebur's current commits because he hasn't made a Git account yet! These will be merged as soon as possible, expect it to stay pretty close to the main for the most part.
