@@ -1,4 +1,4 @@
-## UI Variables
+# UI Variables
 * JFrame frame
 * JTextField p1_name
 * JLabel P1pieces (pieces the player has remaining)
@@ -18,6 +18,7 @@
 * JButton[8][8] board (the button array for each tile of the board)
 * Piece[8]\[8] (An array of piece objects, the objects that will be responsible for drawing what is on the tile)
 * JLabel Turn;
+
 # Standard Variables
 * final int p1 = 0
 * final int p2 = 1
@@ -31,12 +32,14 @@
 * int p1_score_int
 * int p2_score_int
 * boolean p2_human (to determine if player 2 is human or AI)
+
 # PieceIndicator Variables
 * final int p1 = 0
 * final int p2 = 1
 * final int blank = 2
 * int player (Uses one of the above to determine what player it will track, may become redundant based on different implementations)
 * int remaining (Determines how many pieces should be drawn inside the area based on how many pieces the player has left)
+
 # Piece Variables
 * final int p1 = 0
 * final int p2 = 1
