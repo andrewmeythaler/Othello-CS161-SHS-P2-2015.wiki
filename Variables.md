@@ -31,7 +31,7 @@
 * int p1_score_int
 * int p2_score_int
 * boolean p2_human (to determine if player 2 is human or AI)
-* # PieceIndicator Variables
+# PieceIndicator Variables
 * final int p1 = 0
 * final int p2 = 1
 * final int blank = 2
