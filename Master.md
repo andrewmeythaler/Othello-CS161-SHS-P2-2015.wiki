@@ -10,3 +10,5 @@ This page will exist to document the main branch of the project! The master will
 * All UI variables implemented
 * All buttons implemented and with action listeners
 * Reset method created and working
+* Check method created
+* mouseListener created and implemented for board buttons
