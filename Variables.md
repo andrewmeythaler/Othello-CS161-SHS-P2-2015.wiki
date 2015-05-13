@@ -16,7 +16,7 @@
 * PieceIndicator P1indicator (A class that draws a little area to mimic the glass piece holders on the original game)
 * PieceIndicator p2_indicator
 * JButton[8][8] board (the button array for each tile of the board)
-* Piece[8][8] (An array of piece objects, the objects that will be responsible for drawing what is on the tile)
+* Piece[8] [8] (An array of piece objects, the objects that will be responsible for drawing what is on the tile)
 * JLabel Turn;
 # Standard Variables
 * final int p1 = 0
